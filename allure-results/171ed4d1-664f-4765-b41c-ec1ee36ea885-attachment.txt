@@ -1,0 +1,3 @@
+application launched
+login completed
+logout completed

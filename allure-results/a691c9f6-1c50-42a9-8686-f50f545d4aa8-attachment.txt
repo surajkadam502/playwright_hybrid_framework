@@ -1,0 +1,4 @@
+application launched
+login completed
+New Employee Added
+logout completed
